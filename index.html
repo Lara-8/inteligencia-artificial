@@ -1,0 +1,170 @@
+<html>
+<head>
+<title>Inteligência Artificial</title>
+</head>
+<body>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Inteligência Artificial — FITEC 2025</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <style>
+    :root {
+      --bg: #07070b; --card: #0f1116; --muted: #9aa3b2; --accent: #7c5cff; --accent-2: #00d1ff; --glass: rgba(255,255,255,0.04);
+    }
+    * { box-sizing: border-box }
+    body { font-family: Inter, system-ui, Arial; margin: 0; background: linear-gradient(180deg, var(--bg), #04050a); color: #e7eef8; -webkit-font-smoothing: antialiased; }
+    .container { max-width: 1100px; margin: 36px auto; padding: 24px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 18px; }
+    nav a:hover { color: white; }
+    .hero { margin-top: 28px; text-align: center; }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent); border-radius: 16px; padding: 22px; box-shadow: 0 6px 30px rgba(2,6,23,0.6); }
+    h1 { margin: 0; font-size: 28px; }
+    p.lead { color: var(--muted); margin-top: 8px; }
+    main { margin-top: 28px; }
+    section { margin-bottom: 20px; }
+    h2 { font-size: 20px; margin: 0 0 10px 0; display: flex; align-items: center; gap: 10px; color: var(--accent-2); }
+    h2 i { color: var(--accent-2); }
+    .grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 14px; }
+    .item { background: var(--card); padding: 16px; border-radius: 12px; border-left: 3px solid var(--accent-2); }
+    .muted { color: var(--muted); font-size: 14px; }
+    footer { margin-top: 28px; text-align: center; color: var(--muted); font-size: 14px; padding: 18px; }
+    .thanks { margin-top: 40px; background: linear-gradient(180deg, #0b0e17, #0d111c); border: 1px solid #1c1f2b; border-radius: 16px; padding: 24px; box-shadow: 0 0 20px #00d1ff22; }
+    .thanks h3 { color: #00d1ff; margin-bottom: 10px; }
+    @media (max-width:900px){.grid{grid-template-columns:1fr}nav{display:none}}
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <nav>
+      <a href="#oque">O que é IA</a>
+      <a href="#historia">História</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#exemplos">Exemplos</a>
+    </nav>
+  </header>
+
+  <div class="hero card">
+    <h1>Inteligência Artificial</h1>
+    <p class="lead">Explorações detalhadas sobre conceitos, usos, modelos e impactos da IA no cotidiano e no futuro.</p>
+  </div>
+
+  <main>
+    <section id="oque" class="card">
+      <h2><i class="bi bi-cpu"></i> O que é IA</h2>
+      <p class="muted">Inteligência artificial (IA) refere-se a sistemas computacionais capazes de realizar tarefas que normalmente exigiriam inteligência humana — por exemplo, reconhecer padrões, tomar decisões, entender linguagem e aprender com dados.</p>
+    </section>
+
+    <section id="historia" class="card">
+      <h2><i class="bi bi-clock-history"></i> História da IA</h2>
+      <div class="grid">
+        <div class="item">
+          <strong>Origens</strong>
+          <p class="muted">Décadas de 1940–50: ideias iniciais com Alan Turing e trabalhos sobre máquinas que simulam inteligência.</p>
+        </div>
+        <div class="item">
+          <strong>Períodos</strong>
+          <p class="muted">A história tem altos e baixos: eras de otimismo, "invernos da IA" (redução de financiamento) e o ressurgimento com o aprendizado profundo desde 2010.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="cotidiano" class="card">
+      <h2><i class="bi bi-house"></i> Conceito cotidiano e decisões tomadas por IA</h2>
+      <p class="muted">No cotidiano, IA está presente em recomendações (streaming, compras), assistentes virtuais, filtros de spam e sistemas de roteirização. Muitas decisões automatizadas envolvem classificação, ranking e predição — por exemplo, priorizar entregas ou sugerir um medicamento em um sistema de apoio ao diagnóstico (que deve ser usado com cautela).</p>
+    </section>
+
+    <section id="como-funciona" class="card">
+      <h2><i class="bi bi-gear"></i> Como funciona e tipos de IA</h2>
+      <div class="grid">
+        <div class="item">
+          <strong>Como funciona</strong>
+          <p class="muted">Modelos aprendem padrões a partir de dados. O fluxo comum: coleta de dados → pré-processamento → treinamento → validação → inferência (uso em produção).</p>
+        </div>
+        <div class="item">
+          <strong>Tipos de IA</strong>
+          <p class="muted">IA fraca (narrow AI) — projetada para tarefas específicas. IA geral (AGI) — hipotética, capaz de inteligência humana ampla. IA reativa, com memória, teoria da mente (pesquisa) e autoconsciência (hipotética).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="modelos" class="card">
+      <h2><i class="bi bi-diagram-3"></i> Modelos de treinamento e IA mais usadas</h2>
+      <div class="grid">
+        <div class="item">
+          <strong>Modelos</strong>
+          <p class="muted">Redes neurais, árvores de decisão, SVMs, modelos probabilísticos e arquiteturas modernas como Transformers (usados em modelos de linguagem).</p>
+        </div>
+        <div class="item">
+          <strong>IA mais usadas</strong>
+          <p class="muted">Modelos de linguagem (chatbots), visão computacional (detecção/segmentação), sistemas recomendadores e modelos de previsão (séries temporais).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="exemplos" class="card">
+      <h2><i class="bi bi-lightbulb"></i> Exemplos e quando usar IA</h2>
+      <p class="muted">Exemplos práticos: detecção de câncer por imagem, chatbots de suporte, previsões de demanda, otimização de rotas. Use IA quando houver dados suficientes, objetivos bem definidos e quando automação agregar valor (economia de tempo, maior precisão, personalização).</p>
+    </section>
+
+    <section id="beneficios" class="card">
+      <h2><i class="bi bi-rocket"></i> Benefícios e futuro</h2>
+      <p class="muted">Benefícios incluem automação, insights baseados em dados, escalabilidade e personalização. No futuro, espera-se maior integração com sistemas físicos (robótica), melhores interfaces de linguagem e avanços em eficiência e segurança.</p>
+    </section>
+
+    <section id="vantagens" class="card">
+      <h2><i class="bi bi-bar-chart"></i> Vantagens / Desvantagens e importância</h2>
+      <div class="grid">
+        <div class="item">
+          <strong>Vantagens</strong>
+          <ul class="muted">
+            <li>Eficiência e automação</li>
+            <li>Decisões baseadas em dados</li>
+            <li>Escalabilidade</li>
+          </ul>
+        </div>
+        <div class="item">
+          <strong>Desvantagens</strong>
+          <ul class="muted">
+            <li>Viés nos dados</li>
+            <li>Privacidade e segurança</li>
+            <li>Dependência tecnológica e desemprego em certas funções</li>
+          </ul>
+        </div>
+      </div>
+      <p class="muted" style="margin-top:12px">A importância da IA está em oferecer ferramentas para amplificar capacidades humanas — quando usada de forma ética e responsável, pode transformar áreas como saúde, educação e indústria.</p>
+    </section>
+
+    <div class="thanks">
+      <h3><i class="bi bi-stars"></i> Agradecimentos e mensagem final</h3>
+      <p>Buscamos inovar e fazer algo que nunca vimos nas FITECs anteriores, criar um site e fazer a divulgação do mesmo. Foi de extrema importância para a nossa evolução acadêmica.</p>
+      <p>Agradecemos a todos que colaboraram para o sucesso deste projeto. O empenho e dedicação de cada um foram inestimáveis.</p>
+      <p>Um agradecimento especial à nossa equipe do 1º ano do Ensino Médio Básico.</p>
+      <ul>
+        <li>Eduarda Alves</li>
+        <li>Julia da Silva</li>
+        <li>Júlia Nogueira</li>
+        <li>Lara Cardoso</li>
+        <li>Piettro Mello</li>
+        <li>Rafaelly Mendonça</li>
+        <li>Sarah Carolina</li>
+      </ul>
+      <p><strong>Obrigado por fazer parte da nossa FITEC 2025.</strong></p>
+    </div>
+  </main>
+
+  <footer class="card">
+    <div style="display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap">
+      <div class="muted">Feito com ♥ — Projeto FITEC 2025</div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
